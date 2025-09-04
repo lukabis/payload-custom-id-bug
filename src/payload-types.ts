@@ -177,7 +177,7 @@ export interface Post {
 export interface Comment {
   id: number;
   text: string;
-  post: string | Post;
+  post: number | Post;
   updatedAt: string;
   createdAt: string;
 }
@@ -198,7 +198,7 @@ export interface PayloadLockedDocument {
       } | null)
     | ({
         relationTo: 'posts';
-        value: string | Post;
+        value: number | Post;
       } | null)
     | ({
         relationTo: 'comments';

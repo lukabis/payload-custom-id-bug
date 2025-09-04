@@ -7,14 +7,19 @@ export const Posts: CollectionConfig = {
   },
   fields: [
     {
-      name: 'id',
-      required: true,
-      type: 'text',
-    },
-    {
-      name: 'title',
-      type: 'text',
-      required: true,
+      type: 'row',
+      fields: [
+        {
+          name: 'id',
+          required: true,
+          type: 'text',
+        },
+        {
+          name: 'title',
+          type: 'text',
+          required: true,
+        },
+      ],
     },
   ],
 };
